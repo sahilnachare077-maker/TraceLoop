@@ -7,65 +7,29 @@
   <meta name="theme-color" content="#080e19">
   <meta name="description" content="TraceLoop Product Management Dashboard">
   <title>Dashboard | TraceLoop</title>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="dashboard.css">
 </head>
-
 <body>
 
 <div class="app-container">
-
-  <!-- SIDEBAR -->
   <aside class="sidebar" id="sidebar">
-
-    <a href="index.html" class="logo">
-      <span>◈</span> TraceLoop
-    </a>
-
+    <a href="index.html" class="logo"><span>◈</span> TraceLoop</a>
     <div class="sidebar-label">WORKSPACE</div>
-
     <nav class="sidebar-nav">
-
-      <a href="#overview" class="nav-item active">
-        <span>▦</span> Overview
-      </a>
-
-      <a href="#products" class="nav-item">
-        <span>📦</span> My Products
-      </a>
-
-      <a href="#qr" class="nav-item">
-        <span>▧</span> QR Identity
-      </a>
-
-      <a href="#warranty" class="nav-item">
-        <span>◷</span> Warranty
-      </a>
-
-      <a href="#repairs" class="nav-item">
-        <span>↻</span> Repair History
-      </a>
-
+      <a href="#overview" class="nav-item active"><span>▦</span> Overview</a>
+      <a href="#products" class="nav-item"><span>📦</span> My Products</a>
+      <a href="#qr" class="nav-item"><span>▧</span> QR Identity</a>
+      <a href="#warranty" class="nav-item"><span>◷</span> Warranty</a>
+      <a href="#repairs" class="nav-item"><span>↻</span> Repair History</a>
     </nav>
-
     <div class="sidebar-label">ACCOUNT</div>
-
     <nav class="sidebar-nav">
-
-      <a href="#profile" class="nav-item">
-        <span>◉</span> My Profile
-      </a>
-
-      <a href="#settings" class="nav-item">
-        <span>⚙</span> Settings
-      </a>
-
+      <a href="#profile" class="nav-item"><span>◉</span> My Profile</a>
+      <a href="#settings" class="nav-item"><span>⚙</span> Settings</a>
     </nav>
-
     <div class="sidebar-bottom">
       <div class="help-card">
         <span>✦</span>
@@ -73,231 +37,155 @@
         <p>Explore how TraceLoop works.</p>
         <a href="index.html#how">Learn More ↗</a>
       </div>
-
-      <a href="index.html" class="back-home">
-        ← Back to Website
-      </a>
+      <a href="index.html" class="back-home">← Back to Website</a>
     </div>
-
   </aside>
 
-
-  <!-- MAIN CONTENT -->
   <main class="main-content" id="overview">
-
-    <!-- TOPBAR -->
     <header class="topbar">
-
-      <button class="menu-toggle" id="menuToggle">
-        ☰
-      </button>
-
-      <div class="breadcrumb">
-        Workspace <span>/</span> Overview
-      </div>
-
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <div class="breadcrumb">Workspace <span>/</span> Overview</div>
       <div class="topbar-right">
-        <button class="notification-btn" aria-label="Notifications">
-          ♧
-        </button>
-
+        <button class="notification-btn" aria-label="Notifications">♧</button>
         <div class="user-profile">
           <div class="avatar">S</div>
-          <div>
-            <strong>My Account</strong>
-            <small>Product Owner</small>
-          </div>
+          <div><strong>My Account</strong><small>Product Owner</small></div>
         </div>
       </div>
-
     </header>
 
-
-    <!-- DASHBOARD CONTENT -->
     <section class="dashboard-content">
-
       <div class="welcome-section">
         <div>
           <span class="welcome-tag">YOUR PRODUCT WORKSPACE</span>
           <h1>Welcome back! 👋</h1>
           <p>Manage your products and explore their digital journeys.</p>
         </div>
-
-        <button class="add-product-btn" id="addProductBtn">
-          + Add Product
-        </button>
+        <button class="add-product-btn" id="addProductBtn">+ Add Product</button>
       </div>
 
-
-      <!-- STATISTICS -->
       <section class="stats-grid">
-
         <article class="stat-card">
-          <div class="stat-top">
-            <span>Total Products</span>
-            <span class="stat-icon">📦</span>
-          </div>
-          <h2 id="totalProducts">00</h2>
-          <p>Your registered products</p>
+          <div class="stat-top"><span>Total Products</span><span>📦</span></div>
+          <h2 id="totalProducts">00</h2><p>Your registered products</p>
         </article>
-
         <article class="stat-card">
-          <div class="stat-top">
-            <span>Active Warranty</span>
-            <span class="stat-icon">🛡️</span>
-          </div>
-          <h2 id="activeWarranty">00</h2>
-          <p>Products under warranty</p>
+          <div class="stat-top"><span>Active Warranty</span><span>🛡️</span></div>
+          <h2 id="activeWarranty">00</h2><p>Products under warranty</p>
         </article>
-
         <article class="stat-card">
-          <div class="stat-top">
-            <span>Repair Records</span>
-            <span class="stat-icon">🔧</span>
-          </div>
-          <h2 id="repairRecords">00</h2>
-          <p>Total service records</p>
+          <div class="stat-top"><span>Repair Records</span><span>🔧</span></div>
+          <h2 id="repairRecords">00</h2><p>Total service records</p>
         </article>
-
         <article class="stat-card">
-          <div class="stat-top">
-            <span>QR Identities</span>
-            <span class="stat-icon">▦</span>
-          </div>
-          <h2 id="qrIdentities">00</h2>
-          <p>Digital product identities</p>
+          <div class="stat-top"><span>QR Identities</span><span>▦</span></div>
+          <h2 id="qrIdentities">00</h2><p>Digital product identities</p>
         </article>
-
       </section>
 
-
-      <!-- QUICK ACTIONS -->
       <section class="content-section" id="products">
-
         <div class="section-title">
-          <div>
-            <h2>Quick Actions</h2>
-            <p>Manage your product information.</p>
-          </div>
+          <div><h2>Quick Actions</h2><p>Manage your product information.</p></div>
         </div>
-
         <div class="action-grid">
-
           <button class="action-card" id="quickAdd">
-            <span>＋</span>
-            <strong>Add New Product</strong>
-            <small>Register a product</small>
+            <span>＋</span><strong>Add New Product</strong><small>Register a product</small>
           </button>
-
           <button class="action-card" id="quickQR">
-            <span>▦</span>
-            <strong>Generate QR</strong>
-            <small>Create product identity</small>
+            <span>▦</span><strong>Generate QR</strong><small>Create product identity</small>
           </button>
-
           <button class="action-card" id="quickWarranty">
-            <span>◷</span>
-            <strong>Check Warranty</strong>
-            <small>Track expiry dates</small>
+            <span>◷</span><strong>Check Warranty</strong><small>Track expiry dates</small>
           </button>
-
           <button class="action-card" id="quickRepair">
-            <span>↻</span>
-            <strong>Add Repair</strong>
-            <small>Update service history</small>
+            <span>↻</span><strong>Add Repair</strong><small>Update service history</small>
           </button>
-
         </div>
-
       </section>
 
-
-      <!-- RECENT PRODUCTS -->
       <section class="content-section">
-
         <div class="section-title">
-          <div>
-            <h2>Recent Products</h2>
-            <p>Your latest registered products.</p>
-          </div>
-
+          <div><h2>Recent Products</h2><p>Your latest registered products.</p></div>
           <a href="#products" class="view-all">View All →</a>
         </div>
-
         <div class="empty-state" id="emptyProducts">
-
           <div class="empty-icon">📦</div>
-
           <h3>No Products Yet</h3>
-
           <p>Your registered products will appear here.</p>
-
-          <button class="add-product-btn" id="emptyAddBtn">
-            + Register Your First Product
-          </button>
-
+          <button class="add-product-btn" id="emptyAddBtn">+ Register Your First Product</button>
         </div>
-
         <div id="productList" class="product-list"></div>
-
       </section>
 
-
-      <!-- WARRANTY SECTION -->
       <section class="content-section" id="warranty">
-
-        <div class="section-title">
-          <div>
-            <h2>Warranty Overview</h2>
-            <p>Keep track of your product protection.</p>
-          </div>
-        </div>
-
+        <div class="section-title"><div><h2>Warranty Overview</h2><p>Keep track of your product protection.</p></div></div>
         <div class="empty-state compact-empty">
-          <div class="empty-icon">🛡️</div>
-          <h3>No Warranty Records</h3>
-          <p>Warranty information will appear here.</p>
+          <div class="empty-icon">🛡️</div><h3>No Warranty Records</h3><p>Warranty information will appear here.</p>
         </div>
-
       </section>
 
-
-      <!-- REPAIR SECTION -->
       <section class="content-section" id="repairs">
-
-        <div class="section-title">
-          <div>
-            <h2>Repair Timeline</h2>
-            <p>Track product maintenance and service records.</p>
-          </div>
-        </div>
-
+        <div class="section-title"><div><h2>Repair Timeline</h2><p>Track product maintenance and service records.</p></div></div>
         <div class="empty-state compact-empty">
-          <div class="empty-icon">🔧</div>
-          <h3>No Repair History</h3>
-          <p>Your repair records will appear here.</p>
+          <div class="empty-icon">🔧</div><h3>No Repair History</h3><p>Your repair records will appear here.</p>
         </div>
-
       </section>
 
-
-      <!-- FOOTER -->
       <footer class="dashboard-footer">
         <span>◈ TraceLoop</span>
         <p>Every Product Has a Story.</p>
         <small>© 2026 TraceLoop. All rights reserved.</small>
       </footer>
-
     </section>
-
   </main>
-
 </div>
 
-<!-- MOBILE OVERLAY -->
 <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
-<script src="dashboard.js"></script>
+<!-- PRODUCT REGISTRATION MODAL -->
+<div class="modal-overlay" id="productModal" aria-hidden="true">
+  <div class="registration-modal">
+    <div class="modal-header">
+      <div>
+        <span class="welcome-tag">PRODUCT MANAGEMENT</span>
+        <h2>Register New Product</h2>
+        <p>Add your product to your TraceLoop workspace.</p>
+      </div>
+      <button type="button" class="modal-close" id="closeProductModal">×</button>
+    </div>
 
+    <form id="productForm">
+      <label for="productName">Product Name</label>
+      <input id="productName" name="productName" type="text" maxlength="80" placeholder="e.g. Wireless Headphones" required>
+
+      <label for="brandName">Brand</label>
+      <input id="brandName" name="brandName" type="text" maxlength="60" placeholder="e.g. Sony" required>
+
+      <label for="productCategory">Category</label>
+      <select id="productCategory" name="productCategory" required>
+        <option value="">Select Category</option>
+        <option>Electronics</option>
+        <option>Mobile & Accessories</option>
+        <option>Computer & Laptop</option>
+        <option>Home Appliances</option>
+        <option>Fashion</option>
+        <option>Furniture</option>
+        <option>Other</option>
+      </select>
+
+      <label for="purchaseDate">Purchase Date</label>
+      <input id="purchaseDate" name="purchaseDate" type="date" required>
+
+      <div class="modal-actions">
+        <button type="button" class="cancel-btn" id="cancelProduct">Cancel</button>
+        <button type="submit" class="save-btn">Save Product</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="dashboard.js"></script>
 </body>
 </html>
